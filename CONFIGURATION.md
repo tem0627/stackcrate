@@ -1,20 +1,30 @@
 # StackCrate — 設定と権限 / Admin guide
 
-## 設定ファイル
+[日本語](#日本語) · [English](#english) · [StackCrate](README.md)
 
-初回起動で `plugins/StackCrate/config.yml` が生成されます。編集した設定は**通常再起動**で反映します。
+## 日本語
 
-| 項目 | 初期値 | 動作 |
+初回起動時に `plugins/StackCrate/config.yml` が作成されます。設定を編集したら、サーバーを通常どおり再起動してください。
+
+### 設定項目と初期値
+
+| 設定 | 初期値 | 変更するとどうなるか |
 | --- | --- | --- |
-| `crafting.enabled` | `true` | 作業台で新しい箱を作れるか。無効でも、既存箱の利用や管理コマンドによる配布は可能。 |
-| `crafting.shape` / `crafting.ingredients` | [標準3×3レシピ](USAGE.md) | レシピの配置と材料。変更するときは2項目を一緒に指定。 |
-| `storage.max-items-per-box` | `9223372036854775807` | 箱1個に追加収納できる上限。引用符なしの正の整数で指定。 |
-| `storage.excluded-materials` | `[]` | 新しく収納・自動回収できない素材の一覧。 |
-| `auto-pickup.enabled` | `true` | 登録済みの箱への自動回収を有効にするか。 |
-| `reset.enabled` | `true` | 製作枠から中身を永久破棄するリセットを使えるか。 |
-| `display.glint` | `true` | 中身入りの箱の光沢。他の外観パックは変更しません。 |
+| `crafting.enabled` | `true` | `false` にすると新しい箱のクラフトを停止します。既存の箱の利用と管理コマンドによる配布は可能です。 |
+| `crafting.shape` / `crafting.ingredients` | [標準の3×3レシピ](USAGE.md#日本語) | 配置と材料を指定します。変更するときは両方を設定してください。 |
+| `storage.max-items-per-box` | `9223372036854775807` | 箱1個の収納上限です。引用符を付けずに正の整数を指定します。 |
+| `storage.excluded-materials` | `[]` | 新たに収納・自動回収できない素材を、スタック可能なアイテムのIDで指定します。 |
+| `auto-pickup.enabled` | `true` | 登録済みの素材を拾うと、ホットバーや通常のインベントリにある対応する箱に入ります。 |
+| `reset.enabled` | `true` | 製作枠で箱をリセットできます。**結果を取ると中身が消えます。** 破棄を防ぐには `false` にします。 |
+| `display.glint` | `true` | 中身のある箱に光沢を付けます。エンチャントの効果は付かず、外観パックの設定も変わりません。 |
 
-例：銅・エンダーパール・樽で作り、1箱4,096個まで。ダイヤモンドとネザライトブロックの追加収納を除外し、破棄リセットを無効にする場合：
+容量を下げたり、素材を除外したりしても、すでに入っているアイテムは消えません。上限を超えた分も取り出せます。
+
+### 設定例
+
+次の例では、銅インゴット・エンダーパール・樽で箱を作れるようにし、容量を4,096個に制限します。ダイヤモンドとネザライトブロックは新たに収納できません。製作枠でのリセットも無効にします。
+
+既存の項目を**編集**してください。同じファイルに `crafting:` などの見出しを重複して追加しないでください。
 
 ```yaml
 crafting:
@@ -31,24 +41,77 @@ reset:
   enabled: false
 ```
 
-一つの設定ファイルに、同じ見出し（`crafting:` など）を重複して追加しないでください。レシピは1～3行、1～3列で、全行の文字数を揃えます。大文字1文字を材料に割り当て、空白は空き枠です。上限を下げたり素材を除外したりしても、すでに入っているアイテムは消えず、取り出せます。不正な設定でセーフモードに入った場合も、既存箱の取り出しは可能です。サーバーログを確認して設定を修正し、再起動してください。
+レシピは縦横それぞれ1～3マスで、各行の長さをそろえます。材料には英大文字を1文字ずつ割り当て、空きマスは半角スペースで表します。各行は引用符で囲みます。
 
-## 権限と管理コマンド
+**設定エラーでセーフモードになったら：** 新しい箱の作成、収納、自動回収、リセットは停止します。既存の箱からは取り出せます。サーバーログを確認し、設定を修正してから再起動してください。
 
-管理用の権限は **`stackcrate.admin`** の1つです。初期状態ではOPが持ち、権限管理プラグインでこのノードを特定の役割へ付与することもできます。**通常のクラフト、収納、取り出し、自動回収、設置には専用の権限は不要**です。操作ごとの権限はこのベータにはありません。
+### 管理コマンド
 
-| コマンド | できること |
+必要な権限は `stackcrate.admin` です。初期設定ではOPが持ちます。権限管理プラグインを使えば、特定の役割にこの権限を付与できます。通常のクラフト・収納・取り出し・自動回収・設置にこの権限は不要です。このベータ版には操作ごとの個別権限はありません。
+
+| コマンド | 動作 |
 | --- | --- |
-| `/stackcrate give` | ゲーム内の実行者に空箱を1個渡します。空き枠が必要。 |
-| `/stackcrate give <プレイヤー名>` | オンラインのプレイヤーに空箱を1個渡します。コンソールからは対象名が必須。 |
-| `/stackcrate inspect` | 実行者が主手に持った箱の素材と数量を表示します。ゲーム内のみ。 |
+| `/stackcrate give` | 自分に空箱を1個渡します。ゲーム内専用です。 |
+| `/stackcrate give <プレイヤー名>` | オンラインのプレイヤーに空箱を1個渡します。コンソールではプレイヤー名が必須です。 |
+| `/stackcrate inspect` | 主手に持った箱の素材と収納数を表示します。ゲーム内専用です。 |
+
+空箱を受け取るプレイヤーには、インベントリに空き枠が必要です。
+
+[導入](SETUP.md#日本語) · [箱の使い方](USAGE.md#日本語)
 
 ## English
 
-The first start creates `plugins/StackCrate/config.yml`. Start with a fresh configuration. Restart the server normally after changes.
+StackCrate creates `plugins/StackCrate/config.yml` on first startup. After editing it, restart the server normally to apply your changes.
 
-- **Crafting:** `crafting.enabled` controls new-box crafting (default: enabled). To customize it, set `crafting.shape` and `crafting.ingredients` together as shown above. Use one to three rows of equal width, one to three characters each, single uppercase ingredient symbols, and spaces for empty positions.
-- **Storage:** `storage.max-items-per-box` is a positive integer (default: `9223372036854775807`). `storage.excluded-materials` defaults to an empty list. Both affect new deposits only; existing contents stay withdrawable.
-- **Toggles:** `auto-pickup.enabled`, `reset.enabled`, and `display.glint` all default to `true`. Disable reset if players should not be able to destroy contents through crafting.
-- **Safe mode:** if the plugin starts in safe mode after a config error, withdrawals still work. Check the console, fix the configuration, and restart.
-- **Permissions:** `stackcrate.admin` defaults to operators and controls both admin commands. In-game, `/stackcrate give` gives yourself a box; `/stackcrate give <player>` gives one to an online player with an empty slot. The console must name the recipient. In-game `/stackcrate inspect` reports the material and count of the box in your main hand. Normal player actions do not require this permission, and the beta has no separate per-action permission nodes.
+### Settings and defaults
+
+| Setting | Default | What it controls |
+| --- | --- | --- |
+| `crafting.enabled` | `true` | Set to `false` to disable crafting new crates. Players can still use existing crates, and admins can still give them out. |
+| `crafting.shape` / `crafting.ingredients` | [Default 3×3 recipe](USAGE.md#english) | Define the layout and ingredients together when changing the recipe. |
+| `storage.max-items-per-box` | `9223372036854775807` | Maximum number of items per crate. Use a positive integer without quotes. |
+| `storage.excluded-materials` | `[]` | List the IDs of stackable items to block new deposits and automatic pickup of those materials. |
+| `auto-pickup.enabled` | `true` | Matching drops go into crates in the player’s hotbar or main inventory. |
+| `reset.enabled` | `true` | Allows players to reset a crate in a crafting grid. **Taking the result destroys the contents.** Set to `false` to disable this action. |
+| `display.glint` | `true` | Adds a glint to filled crates. It doesn’t add an enchantment or change resource pack settings. |
+
+Lowering the capacity or excluding a material doesn’t remove existing contents. Players can still withdraw every item, even if the crate now exceeds the limit.
+
+### Example configuration
+
+This recipe uses copper ingots, an ender pearl and a barrel. Each crate holds up to 4,096 items. The example also blocks new deposits of diamonds and netherite blocks and disables crafting resets.
+
+**Edit the existing sections.** Don’t add a second `crafting:` or duplicate any other top-level key.
+
+```yaml
+crafting:
+  enabled: true
+  shape: ["CRC", "CBC", "CCC"]
+  ingredients:
+    C: minecraft:copper_ingot
+    R: minecraft:ender_pearl
+    B: minecraft:barrel
+storage:
+  max-items-per-box: 4096
+  excluded-materials: [minecraft:diamond, minecraft:netherite_block]
+reset:
+  enabled: false
+```
+
+Use one to three rows of equal width, with one to three slots per row. Assign a single uppercase letter to each ingredient, use spaces for empty slots and put quotes around each row.
+
+**If a configuration error triggers safe mode:** Crafting, deposits, automatic pickup and resets stop. Players can still withdraw items. Check the server log, fix the configuration and restart the server.
+
+### Admin commands
+
+All admin commands require `stackcrate.admin`. Server operators have this permission by default. You can also assign it to a role using a permissions plugin. Players don’t need this permission to craft crates, store or withdraw items, collect drops or place blocks. This beta doesn’t have separate permissions for each action.
+
+| Command | Effect |
+| --- | --- |
+| `/stackcrate give` | Gives you one empty crate. In game only. |
+| `/stackcrate give <player>` | Gives one empty crate to an online player. The player name is required when running the command from the console. |
+| `/stackcrate inspect` | Shows the material and item count in the crate in your main hand. In game only. |
+
+The recipient needs an empty inventory slot to receive a crate.
+
+[Setup](SETUP.md#english) · [Player guide](USAGE.md#english)
