@@ -6,9 +6,22 @@
 
 [日本語](#日本語) · [English](#english) · [1.0.0-rc.5 — Java Edition beta](https://github.com/tem0627/stackcrate/releases/tag/v1.0.0-rc.5)
 
+| 丸石16スタックを1箱に / 16 stacks in one crate | 箱を手に持って建築 / Build straight from the crate |
+| :---: | :---: |
+| [![丸石1,024個を収納し、64個を取り出す実演 / Storing 1,024 cobblestone and taking out 64](media/rc5/stacking.gif)](media/rc5/stacking.gif) | [![丸石入りのStackCrateを手に持ったプレイヤー / A player holding a crate of cobblestone](media/rc5/held-crate.png)](media/rc5/held-crate.png) |
+
+**字幕付き動画 / Captioned MP4s** · Java Edition 26.2 · Paper 26.2 build 135 · StackCrate 1.0.0-rc.5
+
+| | 日本語字幕 | English captions |
+| --- | --- | --- |
+| 16 秒 / 16s | [丸石1,024個をまとめて運ぶ](https://github.com/tem0627/stackcrate/raw/refs/heads/main/media/rc5/1024-ja.mp4) | [Pack 16 stacks into one crate](https://github.com/tem0627/stackcrate/raw/refs/heads/main/media/rc5/1024-en.mp4) |
+| 40 秒 / 40s | [クラフトから自動回収・設置まで](https://github.com/tem0627/stackcrate/raw/refs/heads/main/media/rc5/guide-ja.mp4) | [Craft, collect and build](https://github.com/tem0627/stackcrate/raw/refs/heads/main/media/rc5/guide-en.mp4) |
+
 ## 日本語
 
 StackCrateは、1つの箱に1種類の素材をまとめて持ち運べるPaperプラグインです。たとえば、丸石を1個入れた箱を持ち歩くと、拾った丸石が自動で箱に入ります。建築するときは、箱を手に持っていつもどおりにブロックを置くだけ。1スタックごとに補充する必要はありません。
+
+実演では[丸石16スタック](media/rc5/before-16-stacks.png)を[1箱にまとめ](media/rc5/stored-1024.png)、[64個を取り出しました](media/rc5/withdraw-960.png)。箱に残るのは960個です。1,024個は今回の例で、収納上限はサーバーの設定によって変わります。
 
 - **プレイヤー向け：** [空箱のレシピと使い方](USAGE.md#日本語)で、素材の登録、取り出し、一括操作を確認できます。クライアント側のMODやリソースパックは不要です。
 - **サーバー管理者向け：** [導入手順](SETUP.md#日本語)と[設定・権限](CONFIGURATION.md#日本語)を参照してください。レシピ、容量、収納対象から除く素材を指定できます。自動回収は初期設定で有効です。
@@ -22,6 +35,8 @@ StackCrateは、1つの箱に1種類の素材をまとめて持ち運べるPaper
 ## English
 
 StackCrate is a Paper plugin that stores one type of material per crate. Put a piece of cobblestone in a crate and keep it in your inventory. As you mine, the cobblestone you pick up goes straight into the crate. When you’re ready to build, hold the crate and place blocks as usual. You won’t need to refill your hotbar after every stack.
+
+In the demo, [16 stacks](media/rc5/before-16-stacks.png) fit into [one crate](media/rc5/stored-1024.png). [Taking out 64 blocks](media/rc5/withdraw-960.png) leaves 960 inside. The 1,024 blocks are an example, not a fixed limit. Server admins set the capacity. In-game instructions are in Japanese.
 
 - **Players:** See the [recipe and controls](USAGE.md#english) to get started, withdraw up to one stack or move items in bulk. No client mod or resource pack is required.
 - **Server admins:** Follow the [setup guide](SETUP.md#english), then [configure the recipe, capacity and excluded materials](CONFIGURATION.md#english). Automatic pickup is on by default.
