@@ -28,7 +28,9 @@ StackCrateは、1つの箱に1種類の素材をまとめて持ち運べるPaper
 
 [配布ページ](https://github.com/tem0627/stackcrate/releases/tag/v1.0.0-rc.5)の **Assets** から `stackcrate-1.0.0-rc.5.jar` を選んでください。**Source code**（zip / tar.gz）に入っているのは配布用の文書などで、JARやプラグインのソースコードではありません。
 
-**検証環境：** Minecraft Java版、Java 25、Paper 26.2（ビルド135）と26.3（ビルド257）。新規導入向けのベータ版です。試作版のアイテム・設定・権限は引き継げません。統合版の操作、独自の外観パック、他プラグインとの組み合わせはサポート対象外です。
+**検証環境：** Minecraft Java版、Java 25。Paper 26.2（ビルド135）、26.3（ビルド257）、26.4（ビルド65・ALPHA）で動作を確認しました。**26.4は実験版のため、テストサーバーでのみお試しください。**
+
+新規導入向けのベータ版です。試作版のアイテム・設定・権限は引き継げません。統合版の操作、独自の外観パック、他プラグインとの組み合わせはサポート対象外です。
 
 [配布条件](TERMS.md#日本語) · [不具合を報告する](https://github.com/tem0627/stackcrate/issues)
 
@@ -43,7 +45,9 @@ In the demo, [16 stacks](media/rc5/before-16-stacks.png) fit into [one crate](me
 
 Download `stackcrate-1.0.0-rc.5.jar` from **Assets** on the [release page](https://github.com/tem0627/stackcrate/releases/tag/v1.0.0-rc.5). The **Source code** archives contain the distribution repository’s files, not the plugin source or the JAR.
 
-**Tested on:** Minecraft Java Edition, Java 25, Paper 26.2 build 135 and Paper 26.3 build 257. This beta is for fresh installations only. It does not migrate items, settings or permissions from earlier prototypes. Bedrock controls, custom visual packs and compatibility with other plugins are outside the scope of this beta.
+**Tested on:** Minecraft Java Edition with Java 25 and Paper 26.2 build 135, 26.3 build 257 and 26.4 build 65 (ALPHA). **Paper 26.4 build 65 is experimental. Use it only on a test server.**
+
+This beta is for fresh installations only. It does not migrate items, settings or permissions from earlier prototypes. Bedrock controls, custom visual packs and compatibility with other plugins are outside the scope of this beta.
 
 [Distribution terms](TERMS.md#english) · [Report a bug](https://github.com/tem0627/stackcrate/issues)
 

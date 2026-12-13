@@ -10,7 +10,7 @@
 
 ### インストール
 
-1. Java 25とPaper 26.2または26.3を用意します。ワールドとプレイヤーデータをバックアップし、まずはテストサーバーで試してください。
+1. Java 25とPaper 26.2または26.3を用意します。ワールドとプレイヤーデータをバックアップし、まずはテストサーバーで試してください。Paper 26.4（ビルド65・ALPHA）でも同じJARで動作を確認しましたが、このビルドは実験版です。テストサーバーでのみお使いください。
 2. [1.0.0-rc.5の配布ページ](https://github.com/tem0627/stackcrate/releases/tag/v1.0.0-rc.5)で **Assets** を開き、`stackcrate-1.0.0-rc.5.jar` をダウンロードします。**Source code** は導入に使いません。
 3. サーバーが停止している状態で、JARを `plugins/` に入れて通常どおり起動します。初回起動時に `plugins/StackCrate/config.yml` が作成されます。
 
@@ -33,7 +33,7 @@ Install StackCrate on the server only. Players don’t need a client mod or reso
 
 ### Install the plugin
 
-1. Use Paper 26.2 or 26.3 with Java 25. Back up your world and player data and try the plugin on a test server first.
+1. Use Paper 26.2 or 26.3 with Java 25. Back up your world and player data and try the plugin on a test server first. We also tested the same JAR on Paper 26.4 build 65 (ALPHA). That build is experimental, so use it only on a test server.
 2. Open **Assets** on the [1.0.0-rc.5 release page](https://github.com/tem0627/stackcrate/releases/tag/v1.0.0-rc.5) and download `stackcrate-1.0.0-rc.5.jar`. Don’t use the **Source code** archives.
 3. With the server stopped, put the JAR in `plugins/` and start the server normally. The first start creates `plugins/StackCrate/config.yml`.
 
