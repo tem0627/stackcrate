@@ -4,9 +4,13 @@
 
 ## 日本語
 
+この日本語ガイドの画像と動画は、rc.5の日本語表示で撮影したものです。rc.6では一部の説明や警告の文言が変わりました。
+
 [操作ガイド（40秒・日本語字幕付きMP4）](https://github.com/tem0627/stackcrate/raw/refs/heads/main/media/rc5/guide-ja.mp4) · [一括収納の実演（16秒・日本語字幕付きMP4）](https://github.com/tem0627/stackcrate/raw/refs/heads/main/media/rc5/1024-ja.mp4)
 
-サバイバルモードで自分のインベントリを開き、まずは丸石で試してみましょう。**空箱の見た目はチェスト、素材を入れた箱の見た目はその素材**です。箱にカーソルを合わせると「収納数」と操作方法が表示されます。
+サバイバルモードで自分のインベントリを開き、まずは丸石で試してみましょう。**空箱の見た目はチェスト、素材を入れた箱の見た目はその素材**です。箱にカーソルを合わせると「収納数」（英語では「Stored」）と操作方法が表示されます。
+
+箱の説明や警告は[サーバーの表示言語](CONFIGURATION.md#表示言語)に従い、素材名は自分のゲームの言語で表示されます。言語の切替後も、以前の箱はそのまま使えます。古い表示が残っていたら、素材を出し入れしてみてください。**表示を変えるためにリセットする必要はありません。**
 
 ### 空箱を作る
 
@@ -66,7 +70,7 @@
 > [!WARNING]
 > **結果欄から箱を取ると、中身はすべて消え、元に戻せません。** 素材を残すには、上の取り出し操作を使ってください。
 
-リセットが有効な場合は、中身の入った箱を1個だけ、2×2または3×3の製作枠に置きます。結果欄の「中身を破棄して空箱に戻す」で素材と数量を確認します。取り消すには入力欄から元の箱を戻すか、結果を取らずに画面を閉じてください。
+リセットが有効な場合は、中身の入った箱を1個だけ、2×2または3×3の製作枠に置きます。結果欄にカーソルを合わせ、素材と個数を確認します。rc.6の日本語表示では「中身をすべて破棄して空箱に戻す」と表示されます。中身を残すには、結果を取らずに製作枠から元の箱を取り出すか、画面を閉じてください。
 
 <img src="media/rc5/reset-warning.png" width="560" alt="リセット確定前の警告。この例では結果を取ると丸石960個が消えます">
 
@@ -74,9 +78,15 @@
 
 ## English
 
-[Craft, collect and build (40s MP4)](https://github.com/tem0627/stackcrate/raw/refs/heads/main/media/rc5/guide-en.mp4) · [Pack 16 stacks into one crate (16s MP4)](https://github.com/tem0627/stackcrate/raw/refs/heads/main/media/rc5/1024-en.mp4) · English captions, Japanese tooltips
+[Store and withdraw (18s MP4)](https://github.com/tem0627/stackcrate/raw/refs/heads/main/media/rc6/1024-en.mp4) · [Full guide: cancel a reset, collect drops and build (40s MP4)](https://github.com/tem0627/stackcrate/raw/refs/heads/main/media/rc6/guide-en.mp4)
 
-Start in Survival mode with a few pieces of cobblestone. **An empty crate looks like a chest. A filled crate looks like the material inside.** Hover over it to see the item count (収納数) and instructions.
+Both videos show rc.6 with English tooltips and captions. Some screenshots below show the same controls in Japanese on rc.5.
+
+Start in Survival mode with a few pieces of cobblestone. **An empty crate looks like a chest. A filled crate looks like the material inside.** Hover over a crate to see the item count (**Stored** or **収納数**) and instructions.
+
+Your admin sets the [server language](CONFIGURATION.md#server-language) for crate instructions and warnings. Material names follow your game language. If a crate still shows the old text after a language change, deposit or withdraw items to refresh it. **You don’t need to reset the crate.**
+
+<img src="media/rc6/empty-en.png" width="560" alt="Empty StackCrate with its English tooltip in rc.6">
 
 ### Craft an empty crate
 
@@ -88,7 +98,7 @@ Arrange the ingredients on a crafting table as shown below. With nothing on your
 | Shulker shell | Ender chest | Shulker shell |
 | Shulker shell | Empty bundle | Shulker shell |
 
-This is the default recipe. Your server may use a different recipe or disable crafting.
+This is the default recipe. Your server may use a different recipe or disable crafting. The screenshot below shows rc.5 with the Japanese UI.
 
 <img src="media/rc5/recipe.png" width="560" alt="The default recipe with an ender chest in the center, an empty bundle below it and an empty crate in the result slot">
 
@@ -100,7 +110,7 @@ This is the default recipe. Your server may use a different recipe or disable cr
 
 Crates accept ordinary items that normally stack to at least two. You can’t deposit named items, items with custom data or materials excluded by the server.
 
-| First stack, added by hand | Next stack, collected automatically |
+| First stack, added by hand (rc.5, Japanese) | Next stack, collected automatically (rc.5, Japanese) |
 | --- | --- |
 | ![The crate holds 64 cobblestone blocks](media/rc5/stored-64.png) | ![Picking up 64 more brings the count to 128](media/rc5/pickup-128.png) |
 
@@ -114,9 +124,9 @@ Crates accept ordinary items that normally stack to at least two. You can’t de
 
 Anything that doesn’t fit stays in the crate instead of dropping on the ground. Before storing a crate in a third-party backpack, use a test crate to check that you can save it and retrieve it with its contents intact.
 
-| Placing a block | Withdrawing a stack |
+| Placing a block (rc.5, Japanese) | Withdrawing a stack (rc.6, English) |
 | --- | --- |
-| ![Placing one of 64 blocks leaves 63 in the crate](media/rc5/placed-63.png) | ![Taking 64 blocks out of 1,024 leaves 960 in the crate](media/rc5/withdraw-960.png) |
+| ![Placing one of 64 blocks leaves 63 in the crate](media/rc5/placed-63.png) | ![Taking 64 blocks out of 1,024 leaves 960 in the crate](media/rc6/withdraw-960-en.png) |
 
 ### Move items in bulk
 
@@ -125,19 +135,19 @@ Close any chest or other container, open your own inventory and double-click a f
 - If you have matching items eligible for storage, they go into the crate up to its capacity. A full crate does nothing in this case. To withdraw instead, pick up the crate and right-click an empty slot.
 - If you have no matching items eligible for storage, the crate fills as many empty slots as it can.
 
-| Before: 16 stacks | After: 1,024 blocks in one crate |
+| Before: 16 stacks (rc.5, Japanese) | After: 1,024 blocks in one crate (rc.6, English) |
 | --- | --- |
-| ![Sixteen slots each hold 64 blocks of cobblestone](media/rc5/before-16-stacks.png) | ![After adding the first stack by hand, a double-click stores the rest](media/rc5/stored-1024.png) |
+| ![Sixteen slots each hold 64 blocks of cobblestone](media/rc5/before-16-stacks.png) | ![A filled StackCrate with a stored count of 1,024](media/rc6/stored-1024-en.png) |
 
-In this [bulk withdrawal example](media/rc5/bulk-withdraw.png), 127 blocks return to the hotbar in stacks of 64 and 63, leaving the crate empty.
+In this [bulk withdrawal example (rc.5, Japanese)](media/rc5/bulk-withdraw.png), 127 blocks return to the hotbar in stacks of 64 and 63, leaving the crate empty.
 
 ### Discard the contents and reset the crate
 
 > [!WARNING]
 > **Taking the crafting result permanently deletes everything in the crate.** To keep the items, withdraw them instead.
 
-If resets are enabled, place one filled crate by itself in a 2×2 or 3×3 crafting grid. Hover over the result labeled **中身を破棄して空箱に戻す** (discard contents and reset) to check the material and quantity. To cancel, take the original crate back from the input slot or close the screen without taking the result.
+If resets are enabled, place one filled crate by itself in a 2×2 or 3×3 crafting grid. Hover over the result to check the material and quantity. In rc.6 with English enabled, the result reads **Discard all contents and keep the box**. To cancel, take the original crate back from the input slot or close the screen without taking the result.
 
-<img src="media/rc5/reset-warning.png" width="560" alt="Reset preview: taking the result would discard all 960 cobblestone blocks in this crate">
+<img src="media/rc6/reset-warning-en.png" width="560" alt="English reset warning in rc.6: taking the result permanently deletes everything in the crate">
 
 [Setup](SETUP.md#english) · [Configuration and permissions](CONFIGURATION.md#english) · [Report a bug](https://github.com/tem0627/stackcrate/issues)

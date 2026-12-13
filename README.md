@@ -4,26 +4,19 @@
 
 **Collect cobblestone as you mine. Build straight from the crate.**
 
-**[JAR をダウンロード / Download 1.0.0-rc.5](https://github.com/tem0627/stackcrate/releases/download/v1.0.0-rc.5/stackcrate-1.0.0-rc.5.jar)** · [導入手順](SETUP.md#日本語) · [Install](SETUP.md#english) · [日本語](#日本語) · [English](#english)
+**[JAR をダウンロード / Download 1.0.0-rc.6](https://github.com/tem0627/stackcrate/releases/download/v1.0.0-rc.6/stackcrate-1.0.0-rc.6.jar)** · [導入手順](SETUP.md#日本語) · [Install](SETUP.md#english) · [日本語](#日本語) · [English](#english)
 
-Paper 26.2 / 26.3 · Java 25 · 新規導入向けベータ / Fresh installs only · Paper 26.4 ALPHA はテスト用 / Test servers only
+Paper 26.2 / 26.3 · Java 25 · Java Edition beta · 26.4 ALPHA はテスト用 / Test servers only
 
-[![丸石のStackCrate：収納数 1024 / In-game tooltip showing 1,024 cobblestone in a single crate](media/rc5/stored-1024-detail.png)](media/rc5/stored-1024.png)
+**日本語が初期設定です。** [英語への切り替え](CONFIGURATION.md#表示言語) · **Want English tooltips?** [Set `display.language` to `en`](CONFIGURATION.md#server-language) for the whole server.
 
-丸石16スタックが、インベントリの1枠に。画像をクリックするとゲーム画面全体を確認できます。
+[![英語版の実機映像：丸石16スタックをまとめて64個取り出す / Pack 16 stacks and take out 64 blocks](media/rc6/demo-en.gif)](https://github.com/tem0627/stackcrate/raw/refs/heads/main/media/rc6/1024-en.mp4)
 
-16 stacks of cobblestone in one slot. Click the tooltip to see the full inventory.
+**rc.6 · Minecraft Java 26.2 · Paper 26.2 build 135**
 
-| 丸石16スタックを1箱に / 16 stacks in one crate | 箱を手に持って建築 / Build straight from the crate |
-| :---: | :---: |
-| [![丸石1,024個を収納し、64個を取り出す実演 / Storing 1,024 cobblestone and taking out 64](media/rc5/stacking.gif)](media/rc5/stacking.gif) | [![丸石入りのStackCrateを手に持ったプレイヤー / A player holding a crate of cobblestone](media/rc5/held-crate.png)](media/rc5/held-crate.png) |
+[英語版の実機画面 / See the full 1,024-block tooltip](media/rc6/stored-1024-en.png) · [収納と取り出し / Store and withdraw (18s)](https://github.com/tem0627/stackcrate/raw/refs/heads/main/media/rc6/1024-en.mp4) · [自動回収・設置・リセットの取り消し / Full guide (40s)](https://github.com/tem0627/stackcrate/raw/refs/heads/main/media/rc6/guide-en.mp4)
 
-**字幕付き動画 / Captioned MP4s** · Java Edition 26.2 · Paper 26.2 build 135 · StackCrate 1.0.0-rc.5
-
-| | 日本語字幕 | English captions |
-| --- | --- | --- |
-| 16 秒 / 16s | [丸石1,024個をまとめて運ぶ](https://github.com/tem0627/stackcrate/raw/refs/heads/main/media/rc5/1024-ja.mp4) | [Pack 16 stacks into one crate](https://github.com/tem0627/stackcrate/raw/refs/heads/main/media/rc5/1024-en.mp4) |
-| 40 秒 / 40s | [クラフトから自動回収・設置まで](https://github.com/tem0627/stackcrate/raw/refs/heads/main/media/rc5/guide-ja.mp4) | [Craft, collect and build](https://github.com/tem0627/stackcrate/raw/refs/heads/main/media/rc5/guide-en.mp4) |
+**日本語で見る（rc.5の実機映像）** · [丸石1,024個をまとめて運ぶ（16秒）](https://github.com/tem0627/stackcrate/raw/refs/heads/main/media/rc5/1024-ja.mp4) · [クラフトから自動回収・設置まで（40秒）](https://github.com/tem0627/stackcrate/raw/refs/heads/main/media/rc5/guide-ja.mp4)
 
 ## 日本語
 
@@ -34,11 +27,11 @@ StackCrateは、大容量収納と建築補助を兼ねたストレージボッ�
 - **プレイヤー向け：** [空箱のレシピと使い方](USAGE.md#日本語)で、素材の登録、取り出し、一括操作を確認できます。クライアント側のMODやリソースパックは不要です。
 - **サーバー管理者向け：** [導入手順](SETUP.md#日本語)と[設定・権限](CONFIGURATION.md#日本語)を参照してください。レシピ、容量、収納対象から除く素材を指定できます。自動回収は初期設定で有効です。
 
-[配布ページ](https://github.com/tem0627/stackcrate/releases/tag/v1.0.0-rc.5)の **Assets** から `stackcrate-1.0.0-rc.5.jar` を選んでください。**Source code**（zip / tar.gz）に入っているのは配布用の文書などで、JARやプラグインのソースコードではありません。
+[配布ページ](https://github.com/tem0627/stackcrate/releases/tag/v1.0.0-rc.6)の **Assets** から `stackcrate-1.0.0-rc.6.jar` を選んでください。**Source code**（zip / tar.gz）に入っているのは配布用の文書などで、JARやプラグインのソースコードではありません。
 
 **検証環境：** Minecraft Java版、Java 25。Paper 26.2（ビルド135）、26.3（ビルド257）、26.4（ビルド65・ALPHA）で動作を確認しました。**26.4は実験版のため、テストサーバーでのみお試しください。**
 
-新規導入向けのベータ版です。試作版のアイテム・設定・権限は引き継げません。統合版の操作、独自の外観パック、他プラグインとの組み合わせはサポート対象外です。
+新規導入とrc.5からの更新に対応しています。試作版のアイテム・設定・権限は引き継げません。統合版の操作、独自の外観パック、他プラグインとの組み合わせはサポート対象外です。
 
 [配布条件](TERMS.md#日本語) · [不具合を報告する](https://github.com/tem0627/stackcrate/issues)
 
@@ -46,16 +39,16 @@ StackCrateは、大容量収納と建築補助を兼ねたストレージボッ�
 
 StackCrate adds portable storage to Paper. Each storage box holds one material. Put a piece of cobblestone in a crate and keep it in your inventory. As you mine, the cobblestone you pick up goes straight into the crate. When you’re ready to build, hold the crate and place blocks as usual. You won’t need to refill your hotbar after every stack.
 
-In the demo, [16 stacks](media/rc5/before-16-stacks.png) fit into [one crate](media/rc5/stored-1024.png). [Taking out 64 blocks](media/rc5/withdraw-960.png) leaves 960 inside. The 1,024 blocks are an example, not a fixed limit. Server admins set the capacity. In-game instructions are in Japanese.
+In the demo, [one crate holds 16 stacks](media/rc6/stored-1024-en.png). [Taking out 64 blocks](media/rc6/withdraw-960-en.png) leaves 960 inside. The 1,024 blocks are an example, not a fixed limit. Server admins set the capacity.
 
 - **Players:** See the [recipe and controls](USAGE.md#english) to get started, withdraw up to one stack or move items in bulk. No client mod or resource pack is required.
 - **Server admins:** Follow the [setup guide](SETUP.md#english), then [configure the recipe, capacity and excluded materials](CONFIGURATION.md#english). Automatic pickup is on by default.
 
-Download `stackcrate-1.0.0-rc.5.jar` from **Assets** on the [release page](https://github.com/tem0627/stackcrate/releases/tag/v1.0.0-rc.5). The **Source code** archives contain the distribution repository’s files, not the plugin source or the JAR.
+Download `stackcrate-1.0.0-rc.6.jar` from **Assets** on the [release page](https://github.com/tem0627/stackcrate/releases/tag/v1.0.0-rc.6). The **Source code** archives contain the distribution repository’s files, not the plugin source or the JAR.
 
 **Tested on:** Minecraft Java Edition with Java 25 and Paper 26.2 build 135, 26.3 build 257 and 26.4 build 65 (ALPHA). **Paper 26.4 build 65 is experimental. Use it only on a test server.**
 
-This beta is for fresh installations only. It does not migrate items, settings or permissions from earlier prototypes. Bedrock controls, custom visual packs and compatibility with other plugins are outside the scope of this beta.
+You can install this beta on a new server or upgrade from rc.5. It does not migrate items, settings or permissions from earlier prototypes. Bedrock controls, custom visual packs and compatibility with other plugins are outside the scope of this beta.
 
 [Distribution terms](TERMS.md#english) · [Report a bug](https://github.com/tem0627/stackcrate/issues)
 
