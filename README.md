@@ -1,10 +1,18 @@
-# StackCrate
+# <img src="media/stackcrate.png" width="56" height="56" alt=""> StackCrate
 
 **拾った丸石を、箱からそのまま設置。**
 
 **Collect cobblestone as you mine. Build straight from the crate.**
 
-[日本語](#日本語) · [English](#english) · [1.0.0-rc.5 — Java Edition beta](https://github.com/tem0627/stackcrate/releases/tag/v1.0.0-rc.5)
+**[JAR をダウンロード / Download 1.0.0-rc.5](https://github.com/tem0627/stackcrate/releases/download/v1.0.0-rc.5/stackcrate-1.0.0-rc.5.jar)** · [導入手順](SETUP.md#日本語) · [Install](SETUP.md#english) · [日本語](#日本語) · [English](#english)
+
+Paper 26.2 / 26.3 · Java 25 · 新規導入向けベータ / Fresh installs only · Paper 26.4 ALPHA はテスト用 / Test servers only
+
+[![丸石のStackCrate：収納数 1024 / In-game tooltip showing 1,024 cobblestone in a single crate](media/rc5/stored-1024-detail.png)](media/rc5/stored-1024.png)
+
+丸石16スタックが、インベントリの1枠に。画像をクリックするとゲーム画面全体を確認できます。
+
+16 stacks of cobblestone in one slot. Click the tooltip to see the full inventory.
 
 | 丸石16スタックを1箱に / 16 stacks in one crate | 箱を手に持って建築 / Build straight from the crate |
 | :---: | :---: |
@@ -19,7 +27,7 @@
 
 ## 日本語
 
-StackCrateは、1つの箱に1種類の素材をまとめて持ち運べるPaperプラグインです。たとえば、丸石を1個入れた箱を持ち歩くと、拾った丸石が自動で箱に入ります。建築するときは、箱を手に持っていつもどおりにブロックを置くだけ。1スタックごとに補充する必要はありません。
+StackCrateは、大容量収納と建築補助を兼ねたストレージボックスを追加するPaperプラグインです。1箱に入る素材は1種類。たとえば、丸石を1個入れた箱を持ち歩くと、拾った丸石が自動で箱に入ります。建築するときは、箱を手に持っていつもどおりにブロックを置くだけ。1スタックごとに補充する必要はありません。
 
 実演では[丸石16スタック](media/rc5/before-16-stacks.png)を[1箱にまとめ](media/rc5/stored-1024.png)、[64個を取り出しました](media/rc5/withdraw-960.png)。箱に残るのは960個です。1,024個は今回の例で、収納上限はサーバーの設定によって変わります。
 
@@ -36,7 +44,7 @@ StackCrateは、1つの箱に1種類の素材をまとめて持ち運べるPaper
 
 ## English
 
-StackCrate is a Paper plugin that stores one type of material per crate. Put a piece of cobblestone in a crate and keep it in your inventory. As you mine, the cobblestone you pick up goes straight into the crate. When you’re ready to build, hold the crate and place blocks as usual. You won’t need to refill your hotbar after every stack.
+StackCrate adds portable storage to Paper. Each storage box holds one material. Put a piece of cobblestone in a crate and keep it in your inventory. As you mine, the cobblestone you pick up goes straight into the crate. When you’re ready to build, hold the crate and place blocks as usual. You won’t need to refill your hotbar after every stack.
 
 In the demo, [16 stacks](media/rc5/before-16-stacks.png) fit into [one crate](media/rc5/stored-1024.png). [Taking out 64 blocks](media/rc5/withdraw-960.png) leaves 960 inside. The 1,024 blocks are an example, not a fixed limit. Server admins set the capacity. In-game instructions are in Japanese.
 
@@ -56,6 +64,10 @@ This beta is for fresh installations only. It does not migrate items, settings o
 [scalar001さんのStorageBox MOD](https://www.curseforge.com/minecraft/mc-mods/storagebox-mod)に着想を得た、非公式の独立実装です。元のMODの移植ではなく、保存データに互換性はありません。開発には生成AIを活用しています。
 
 StackCrate is an independent, unofficial plugin inspired by [StorageBox MOD by scalar001](https://www.curseforge.com/minecraft/mc-mods/storagebox-mod). It is not a port and cannot import the original mod’s saved data. StackCrate was developed with the help of generative AI.
+
+ロゴは生成AIで作成しました。スクリーンショットと動画は実際のゲーム画面を撮影したものです。
+
+The project icon is AI-generated. The screenshots and videos show actual gameplay.
 
 StackCrateはMinecraftの公式製品ではなく、MojangおよびMicrosoftの承認を受けたものでも、両社と提携したものでもありません。
 
