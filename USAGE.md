@@ -8,7 +8,7 @@
 
 [操作ガイド（40秒・日本語字幕付きMP4）](https://github.com/tem0627/stackcrate/raw/refs/heads/main/media/rc5/guide-ja.mp4) · [一括収納の実演（16秒・日本語字幕付きMP4）](https://github.com/tem0627/stackcrate/raw/refs/heads/main/media/rc5/1024-ja.mp4)
 
-サバイバルモードで自分のインベントリを開き、まずは丸石で試してみましょう。**空箱の見た目はチェスト、素材を入れた箱の見た目はその素材**です。箱にカーソルを合わせると「収納数」（英語では「Stored」）と操作方法が表示されます。
+サバイバルモードで自分のインベントリを開き、まずは丸石で試してみましょう。空箱は通常のチェストと同じ見た目です。[任意のパック](PACKS.md#日本語)を使うと、空箱に青緑の封印が付きます。**素材を入れると、どちらも中身の見た目に変わります。**箱にカーソルを合わせると「収納数」（英語では「Stored」）と操作方法が表示されます。
 
 箱の説明や警告は[サーバーの表示言語](CONFIGURATION.md#表示言語)に従い、素材名は自分のゲームの言語で表示されます。言語の切替後も、以前の箱はそのまま使えます。古い表示が残っていたら、素材を出し入れしてみてください。**表示を変えるためにリセットする必要はありません。**
 
@@ -82,7 +82,7 @@
 
 Both videos show rc.6 with English tooltips and captions. Some screenshots below show the same controls in Japanese on rc.5.
 
-Start in Survival mode with a few pieces of cobblestone. **An empty crate looks like a chest. A filled crate looks like the material inside.** Hover over a crate to see the item count (**Stored** or **収納数**) and instructions.
+Start in Survival mode with a few pieces of cobblestone. An empty crate looks like a chest by default. With the [optional resource pack](PACKS.md#english), it has a turquoise seal. **Either way, a filled crate looks like the material inside.** Hover over a crate to see the item count (**Stored** or **収納数**) and instructions.
 
 Your admin sets the [server language](CONFIGURATION.md#server-language) for crate instructions and warnings. Material names follow your game language. If a crate still shows the old text after a language change, deposit or withdraw items to refresh it. **You don’t need to reset the crate.**
 

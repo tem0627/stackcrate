@@ -8,6 +8,8 @@
 
 Paper 26.2 / 26.3 · Java 25 · Java Edition beta · 26.4 ALPHA はテスト用 / Test servers only
 
+**[空箱の専用モデルを使う / Optional empty crate pack](PACKS.md)** · Java 26.2–26.4 · [Geyser（試験用 / experimental）](PACKS.md#geyser)
+
 **日本語が初期設定です。** [英語への切り替え](CONFIGURATION.md#表示言語) · **Want English tooltips?** [Set `display.language` to `en`](CONFIGURATION.md#server-language) for the whole server.
 
 [![英語版の実機映像：丸石16スタックをまとめて64個取り出す / Pack 16 stacks and take out 64 blocks](media/rc6/demo-en.gif)](https://github.com/tem0627/stackcrate/raw/refs/heads/main/media/rc6/1024-en.mp4)
@@ -31,7 +33,7 @@ StackCrateは、大容量収納と建築補助を兼ねたストレージボッ�
 
 **検証環境：** Minecraft Java版、Java 25。Paper 26.2（ビルド135）、26.3（ビルド257）、26.4（ビルド65・ALPHA）で動作を確認しました。**26.4は実験版のため、テストサーバーでのみお試しください。**
 
-新規導入とrc.5からの更新に対応しています。試作版のアイテム・設定・権限は引き継げません。統合版の操作、独自の外観パック、他プラグインとの組み合わせはサポート対象外です。
+新規導入とrc.5からの更新に対応しています。試作版のアイテム・設定・権限は引き継げません。統合版の操作、他の外観パックやプラグインとの組み合わせはサポート対象外です。
 
 [配布条件](TERMS.md#日本語) · [不具合を報告する](https://github.com/tem0627/stackcrate/issues)
 
@@ -48,7 +50,7 @@ Download `stackcrate-1.0.0-rc.6.jar` from **Assets** on the [release page](https
 
 **Tested on:** Minecraft Java Edition with Java 25 and Paper 26.2 build 135, 26.3 build 257 and 26.4 build 65 (ALPHA). **Paper 26.4 build 65 is experimental. Use it only on a test server.**
 
-You can install this beta on a new server or upgrade from rc.5. It does not migrate items, settings or permissions from earlier prototypes. Bedrock controls, custom visual packs and compatibility with other plugins are outside the scope of this beta.
+You can install this beta on a new server or upgrade from rc.5. It does not migrate items, settings or permissions from earlier prototypes. Bedrock controls, third-party resource packs and compatibility with other plugins are outside the scope of this beta.
 
 [Distribution terms](TERMS.md#english) · [Report a bug](https://github.com/tem0627/stackcrate/issues)
 

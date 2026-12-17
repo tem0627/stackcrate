@@ -6,6 +6,8 @@
 
 StackCrateはサーバーにだけ導入します。プレイヤーにMODやリソースパックは不要です。箱の説明や警告は初期設定では日本語です。管理者は[サーバー全体の表示言語](CONFIGURATION.md#表示言語)を英語に切り替えられます。素材名はプレイヤーごとのゲームの言語で表示されます。
 
+普通のチェストと空箱を見分けたい場合は、[空箱用のリソースパック](PACKS.md#日本語)をお試しください。Java版では自分の画面だけに適用でき、サーバーの再起動は不要です。
+
 ### 新規導入・rc.5からの更新
 
 Java 25とPaper 26.2（ビルド135）または26.3（ビルド257）を用意します。**Paper 26.4（ビルド65・ALPHA）は実験版です。テストサーバーでのみお使いください。**
@@ -42,6 +44,8 @@ plugins/
 ## English
 
 Install StackCrate on the server only. Players don’t need a client mod or resource pack. Instructions and warnings are in Japanese by default. Admins can [switch the server to English](CONFIGURATION.md#server-language). Minecraft displays material names in each player’s game language.
+
+Want to tell empty crates apart from regular chests? Java players can [enable the optional pack](PACKS.md#english) on their own client. No server restart is needed.
 
 ### Install or update from rc.5
 
