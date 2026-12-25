@@ -65,6 +65,10 @@
 
 [一括で取り出した例](media/rc5/bulk-withdraw.png)では、丸石127個が64個と63個に分かれて手元に戻り、箱が空になりました。
 
+### 村人・行商人と取引する
+
+rc.7では、エメラルドや本の代わりに箱が選ばれそうになると自動入力を止めます。必要な分を取り出し、取引の材料欄に普通のアイテムを入れてください。すでに箱が材料欄にある場合は、カーソルに何も持たずに左クリックして箱を回収します。
+
 ### 中身を捨ててリセットする
 
 > [!WARNING]
@@ -140,6 +144,10 @@ Close any chest or other container, open your own inventory and double-click a f
 | ![Sixteen slots each hold 64 blocks of cobblestone](media/rc5/before-16-stacks.png) | ![A filled StackCrate with a stored count of 1,024](media/rc6/stored-1024-en.png) |
 
 In this [bulk withdrawal example (rc.5, Japanese)](media/rc5/bulk-withdraw.png), 127 blocks return to the hotbar in stacks of 64 and 63, leaving the crate empty.
+
+### Trade with villagers and wandering traders
+
+In rc.7, if autofill would pick a crate instead of an emerald, book or other payment, StackCrate stops it. Withdraw what you need and put the loose items in the trade slots yourself. If a crate is already in a payment slot, left-click it with an empty cursor to pick it up.
 
 ### Discard the contents and reset the crate
 

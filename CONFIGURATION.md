@@ -8,7 +8,7 @@
 
 ### 表示言語
 
-rc.6では、箱の名前と説明、破棄の警告、管理コマンドの応答をサーバー全体で日本語か英語に切り替えられます。素材名は各プレイヤーのゲームの言語で表示されます。
+箱の名前と説明、破棄の警告、管理コマンドの応答をサーバー全体で日本語か英語に切り替えられます。素材名は各プレイヤーのゲームの言語で表示されます。
 
 英語にするには、既存の `display:` の下で `language: en` を指定します。rc.5の設定を使っている場合は、`language` の行だけを追加してください。`display:` がなければ、次の例のように追加します。`glint` など既存の設定はそのまま残してください。
 
@@ -82,7 +82,7 @@ StackCrate creates `plugins/StackCrate/config.yml` on first startup. After editi
 
 ### Server language
 
-In rc.6, you can choose English or Japanese for crate names, tooltips, reset warnings and admin command replies. This setting applies to everyone on the server. Minecraft still translates material names into each player’s game language.
+You can choose English or Japanese for crate names, tooltips, reset warnings and admin command replies. This setting applies to everyone on the server. Minecraft still translates material names into each player’s game language.
 
 For English, set `language: en` under the existing `display:` section. If you’re updating from rc.5, add just the `language` line. If there’s no `display:` section, add one as shown below. Keep your existing `glint` value and other settings.
 

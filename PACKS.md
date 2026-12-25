@@ -10,7 +10,7 @@
 
 ### Java版で使う
 
-1. StackCrate rc.6 が入っているサーバーで使います。上の ZIP をダウンロードし、解凍せずに保管します。
+1. StackCrate rc.6 または rc.7 が入っているサーバーで使います。上の ZIP をダウンロードし、解凍せずに保管します。
 2. Minecraft の「設定」→「リソースパック」からフォルダーを開き、ZIP を入れます。
 3. 一覧で **StackCrate** のパックを選んで有効にし、「完了」を押します。自分の画面だけに反映されます。
 4. [空箱を作り](USAGE.md#日本語)、通常のチェストと並べてみてください。元に戻すには、このパックを無効にします。箱や中身を捨てる必要はありません。
@@ -27,7 +27,7 @@ Java 26.2・26.3・26.4 の各公式クライアントの読み込み処理で�
 
 ### Java Edition setup
 
-1. Join a server running StackCrate rc.6. Download the ZIP above and keep it zipped.
+1. Join a server running StackCrate rc.6 or rc.7. Download the ZIP above and keep it zipped.
 2. In Minecraft, open **Options → Resource Packs → Open Pack Folder** and put the ZIP in that folder.
 3. Enable the **StackCrate** pack and select **Done**. Only your client changes.
 4. [Craft an empty crate](USAGE.md#english) and compare it with a regular chest. To switch back, disable the pack. Keep your crates and their contents.

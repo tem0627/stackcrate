@@ -4,7 +4,7 @@
 
 **Collect cobblestone as you mine. Build straight from the crate.**
 
-**[JAR をダウンロード / Download 1.0.0-rc.6](https://github.com/tem0627/stackcrate/releases/download/v1.0.0-rc.6/stackcrate-1.0.0-rc.6.jar)** · [導入手順](SETUP.md#日本語) · [Install](SETUP.md#english) · [日本語](#日本語) · [English](#english)
+**[JAR をダウンロード / Download 1.0.0-rc.7](https://github.com/tem0627/stackcrate/releases/download/v1.0.0-rc.7/stackcrate-1.0.0-rc.7.jar)** · [導入手順](SETUP.md#日本語) · [Install](SETUP.md#english) · [日本語](#日本語) · [English](#english)
 
 Paper 26.2 / 26.3 · Java 25 · Java Edition beta · 26.4 ALPHA はテスト用 / Test servers only
 
@@ -22,6 +22,8 @@ Paper 26.2 / 26.3 · Java 25 · Java Edition beta · 26.4 ALPHA はテスト用 
 
 ## 日本語
 
+**rc.7：** 村人・行商人との取引で箱が丸ごと消費される問題を修正しました。[更新内容と手動での支払い方法](releases/v1.0.0-rc.7.md#日本語)
+
 StackCrateは、大容量収納と建築補助を兼ねたストレージボックスを追加するPaperプラグインです。1箱に入る素材は1種類。たとえば、丸石を1個入れた箱を持ち歩くと、拾った丸石が自動で箱に入ります。建築するときは、箱を手に持っていつもどおりにブロックを置くだけ。1スタックごとに補充する必要はありません。
 
 実演では[丸石16スタック](media/rc5/before-16-stacks.png)を[1箱にまとめ](media/rc5/stored-1024.png)、[64個を取り出しました](media/rc5/withdraw-960.png)。箱に残るのは960個です。1,024個は今回の例で、収納上限はサーバーの設定によって変わります。
@@ -29,15 +31,17 @@ StackCrateは、大容量収納と建築補助を兼ねたストレージボッ�
 - **プレイヤー向け：** [空箱のレシピと使い方](USAGE.md#日本語)で、素材の登録、取り出し、一括操作を確認できます。クライアント側のMODやリソースパックは不要です。
 - **サーバー管理者向け：** [導入手順](SETUP.md#日本語)と[設定・権限](CONFIGURATION.md#日本語)を参照してください。レシピ、容量、収納対象から除く素材を指定できます。自動回収は初期設定で有効です。
 
-[配布ページ](https://github.com/tem0627/stackcrate/releases/tag/v1.0.0-rc.6)の **Assets** から `stackcrate-1.0.0-rc.6.jar` を選んでください。**Source code**（zip / tar.gz）に入っているのは配布用の文書などで、JARやプラグインのソースコードではありません。
+[配布ページ](https://github.com/tem0627/stackcrate/releases/tag/v1.0.0-rc.7)の **Assets** から `stackcrate-1.0.0-rc.7.jar` を選んでください。**Source code**（zip / tar.gz）に入っているのは配布用の文書などで、JARやプラグインのソースコードではありません。
 
 **検証環境：** Minecraft Java版、Java 25。Paper 26.2（ビルド135）、26.3（ビルド257）、26.4（ビルド65・ALPHA）で動作を確認しました。**26.4は実験版のため、テストサーバーでのみお試しください。**
 
-新規導入とrc.5からの更新に対応しています。試作版のアイテム・設定・権限は引き継げません。統合版の操作、他の外観パックやプラグインとの組み合わせはサポート対象外です。
+新規導入とrc.5・rc.6からの更新に対応しています。試作版のアイテム・設定・権限は引き継げません。統合版の操作、他の外観パックやプラグインとの組み合わせはサポート対象外です。
 
 [配布条件](TERMS.md#日本語) · [不具合を報告する](https://github.com/tem0627/stackcrate/issues)
 
 ## English
+
+**New in rc.7:** Villager and wandering trader payments no longer consume an entire crate. [See the fix and how to pay manually](releases/v1.0.0-rc.7.md#english).
 
 StackCrate adds portable storage to Paper. Each storage box holds one material. Put a piece of cobblestone in a crate and keep it in your inventory. As you mine, the cobblestone you pick up goes straight into the crate. When you’re ready to build, hold the crate and place blocks as usual. You won’t need to refill your hotbar after every stack.
 
@@ -46,11 +50,11 @@ In the demo, [one crate holds 16 stacks](media/rc6/stored-1024-en.png). [Taking 
 - **Players:** See the [recipe and controls](USAGE.md#english) to get started, withdraw up to one stack or move items in bulk. No client mod or resource pack is required.
 - **Server admins:** Follow the [setup guide](SETUP.md#english), then [configure the recipe, capacity and excluded materials](CONFIGURATION.md#english). Automatic pickup is on by default.
 
-Download `stackcrate-1.0.0-rc.6.jar` from **Assets** on the [release page](https://github.com/tem0627/stackcrate/releases/tag/v1.0.0-rc.6). The **Source code** archives contain the distribution repository’s files, not the plugin source or the JAR.
+Download `stackcrate-1.0.0-rc.7.jar` from **Assets** on the [release page](https://github.com/tem0627/stackcrate/releases/tag/v1.0.0-rc.7). The **Source code** archives contain the distribution repository’s files, not the plugin source or the JAR.
 
 **Tested on:** Minecraft Java Edition with Java 25 and Paper 26.2 build 135, 26.3 build 257 and 26.4 build 65 (ALPHA). **Paper 26.4 build 65 is experimental. Use it only on a test server.**
 
-You can install this beta on a new server or upgrade from rc.5. It does not migrate items, settings or permissions from earlier prototypes. Bedrock controls, third-party resource packs and compatibility with other plugins are outside the scope of this beta.
+You can install this beta on a new server or upgrade from rc.5 or rc.6. It does not migrate items, settings or permissions from earlier prototypes. Bedrock controls, third-party resource packs and compatibility with other plugins are outside the scope of this beta.
 
 [Distribution terms](TERMS.md#english) · [Report a bug](https://github.com/tem0627/stackcrate/issues)
 
