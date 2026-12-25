@@ -67,7 +67,15 @@
 
 ### 村人・行商人と取引する
 
-rc.7では、エメラルドや本の代わりに箱が選ばれそうになると自動入力を止めます。必要な分を取り出し、取引の材料欄に普通のアイテムを入れてください。すでに箱が材料欄にある場合は、カーソルに何も持たずに左クリックして箱を回収します。
+取引一覧で商品を選ぶと、村人や行商人の取引画面に支払い用のアイテムが自動で入ります。エメラルドや本の代わりに箱が選ばれそうなときは、StackCrate が自動入力を止めます。箱の中身を直接支払いに使うことはできません。
+
+**警告が出たら、その画面では購入できません。** 前の商品が表示されたままでも、手動で支払わないでください。
+
+1. 支払い欄に箱があれば、カーソルに何も持たずに左クリックで回収し、取引画面を閉じます。
+2. 支払いに必要な分を取り出し、該当する素材の箱をチェストに預けます。
+3. 取引画面を開き直し、商品を選び直します。結果欄に欲しい品があることを確認してから受け取ってください。
+
+**かまど：** 濡れたスポンジを焼くとき、燃料欄に空バケツを入れた箱があると精錬が止まります。箱を取り出し、水をくみたい場合は普通の空バケツを入れてください。
 
 ### 中身を捨ててリセットする
 
@@ -147,7 +155,15 @@ In this [bulk withdrawal example (rc.5, Japanese)](media/rc5/bulk-withdraw.png),
 
 ### Trade with villagers and wandering traders
 
-In rc.7, if autofill would pick a crate instead of an emerald, book or other payment, StackCrate stops it. Withdraw what you need and put the loose items in the trade slots yourself. If a crate is already in a payment slot, left-click it with an empty cursor to pick it up.
+Selecting an offer normally fills the payment slots for you. If Minecraft would pick a crate instead of a loose emerald, book or other item, StackCrate stops autofill. Trades never draw from a crate’s contents.
+
+**A warning blocks purchases in that window.** The previous offer may still be visible. Don’t try to pay for it manually.
+
+1. If a crate is in a payment slot, left-click it with an empty cursor to pick it up. Close the trade window.
+2. Withdraw the items you need and put any crates of those items in a chest.
+3. Open the trade window again, select the offer and check the result before taking it.
+
+**Furnaces:** If the fuel slot holds a crate of empty buckets, the furnace won’t finish drying a wet sponge. Remove the crate and use a regular empty bucket to collect the water.
 
 ### Discard the contents and reset the crate
 

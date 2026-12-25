@@ -8,20 +8,20 @@ StackCrateはサーバーにだけ導入します。プレイヤーにMODやリ�
 
 普通のチェストと空箱を見分けたい場合は、[空箱用のリソースパック](PACKS.md#日本語)をお試しください。Java版では自分の画面だけに適用でき、サーバーの再起動は不要です。
 
-### 新規導入・rc.5・rc.6からの更新
+### 新規導入・rc.5～rc.7からの更新
 
 Java 25とPaper 26.2（ビルド135）または26.3（ビルド257）を用意します。**Paper 26.4（ビルド65・ALPHA）は実験版です。テストサーバーでのみお使いください。**
 
-1. [stackcrate-1.0.0-rc.7.jar をダウンロード](https://github.com/tem0627/stackcrate/releases/download/v1.0.0-rc.7/stackcrate-1.0.0-rc.7.jar)します。[配布ページ](https://github.com/tem0627/stackcrate/releases/tag/v1.0.0-rc.7)では **Assets** のJARを選んでください。**Source code** は導入に使いません。
+1. [stackcrate-1.0.0-rc.8.jar をダウンロード](https://github.com/tem0627/stackcrate/releases/download/v1.0.0-rc.8/stackcrate-1.0.0-rc.8.jar)します。[配布ページ](https://github.com/tem0627/stackcrate/releases/tag/v1.0.0-rc.8)では **Assets** のJARを選んでください。**Source code** は導入に使いません。
 2. まずテストサーバーで試してください。サーバーを停止し、ワールド、プレイヤーデータ、既存の設定をバックアップします。
-3. 新規導入ならJARを `plugins/` に入れます。**rc.5・rc.6からの更新なら、古いJARを新しいJARに差し替え、`plugins/StackCrate/config.yml` は残します。** 2つのJARを同時に入れないでください。
+3. 新規導入ならJARを `plugins/` に入れます。**rc.5～rc.7からの更新なら、古いJARを新しいJARに差し替え、`plugins/StackCrate/config.yml` は残します。** 2つのJARを同時に入れないでください。
 4. 通常どおり起動します。初回起動時は設定ファイルが自動で作成されます。日本語で使う場合は、rc.5の設定ファイルに `display.language` を追加する必要はありません。
 
-rc.5・rc.6の箱はそのまま使えます。箱の表示は素材を出し入れしたときに更新されます。**表示を変えるために箱をリセットしないでください。製作枠に箱を置いて結果を取ると、中身が永久に消えます。** 旧StorageBox試作版との併用や、試作版のアイテム・設定・権限の引き継ぎには対応していません。
+rc.5～rc.7の箱はそのまま使えます。箱の表示は素材を出し入れしたときに更新されます。**表示を変えるために箱をリセットしないでください。製作枠に箱を置いて結果を取ると、中身が永久に消えます。** 旧StorageBox試作版との併用や、試作版のアイテム・設定・権限の引き継ぎには対応していません。
 
 ```text
 plugins/
-├── stackcrate-1.0.0-rc.7.jar
+├── stackcrate-1.0.0-rc.8.jar
 └── StackCrate/
     └── config.yml
 ```
@@ -47,20 +47,20 @@ Install StackCrate on the server only. Players don’t need a client mod or reso
 
 Want to tell empty crates apart from regular chests? Java players can [enable the optional pack](PACKS.md#english) on their own client. No server restart is needed.
 
-### Install or update from rc.5 or rc.6
+### Install or update from rc.5, rc.6 or rc.7
 
 Use Java 25 with Paper 26.2 build 135 or 26.3 build 257. **Paper 26.4 build 65 (ALPHA) is experimental. Use it only on a test server.**
 
-1. [Download stackcrate-1.0.0-rc.7.jar](https://github.com/tem0627/stackcrate/releases/download/v1.0.0-rc.7/stackcrate-1.0.0-rc.7.jar). On the [release page](https://github.com/tem0627/stackcrate/releases/tag/v1.0.0-rc.7), choose the JAR under **Assets**, not a **Source code** archive.
+1. [Download stackcrate-1.0.0-rc.8.jar](https://github.com/tem0627/stackcrate/releases/download/v1.0.0-rc.8/stackcrate-1.0.0-rc.8.jar). On the [release page](https://github.com/tem0627/stackcrate/releases/tag/v1.0.0-rc.8), choose the JAR under **Assets**, not a **Source code** archive.
 2. Try the plugin on a test server first. Stop the server and back up the world, player data and any existing configuration.
-3. For a new installation, put the JAR in `plugins/`. **Updating from rc.5 or rc.6? Replace the old JAR and keep `plugins/StackCrate/config.yml`.** Don’t leave both JARs in the folder.
+3. For a new installation, put the JAR in `plugins/`. **Updating from rc.5, rc.6 or rc.7? Replace the old JAR and keep `plugins/StackCrate/config.yml`.** Don’t leave both JARs in the folder.
 4. Start the server normally. StackCrate creates the configuration file on first use. For English, set `display.language` to `en` and restart. An rc.5 configuration without that setting continues to use Japanese.
 
-You can keep using your rc.5 and rc.6 crates. Their text updates when you deposit or withdraw items. **Don’t reset a crate to change its language. Taking the crafting result permanently deletes its contents.** Running StackCrate alongside earlier StorageBox prototypes is unsupported. StackCrate doesn’t import their items, settings or permissions.
+You can keep using your rc.5, rc.6 and rc.7 crates. Their text updates when you deposit or withdraw items. **Don’t reset a crate to change its language. Taking the crafting result permanently deletes its contents.** Running StackCrate alongside earlier StorageBox prototypes is unsupported. StackCrate doesn’t import their items, settings or permissions.
 
 ```text
 plugins/
-├── stackcrate-1.0.0-rc.7.jar
+├── stackcrate-1.0.0-rc.8.jar
 └── StackCrate/
     └── config.yml
 ```
