@@ -75,7 +75,7 @@
 2. 支払いに必要な分を取り出し、該当する素材の箱をチェストに預けます。
 3. 取引画面を開き直し、商品を選び直します。結果欄に欲しい品があることを確認してから受け取ってください。
 
-**かまど：** 濡れたスポンジを焼くとき、燃料欄に空バケツを入れた箱があると精錬が止まります。箱を取り出し、水をくみたい場合は普通の空バケツを入れてください。
+**かまど：** 通常、箱は燃料欄に入れられません。すでに入っている場合は、**カーソルに何も持たずに燃料欄の箱を左クリック**して、インベントリに戻してください。空バケツを収納した箱が入っている間は、濡れたスポンジの精錬が止まります。水をくむには普通の空バケツを使います。
 
 ### 中身を捨ててリセットする
 
@@ -163,7 +163,7 @@ Selecting an offer normally fills the payment slots for you. If Minecraft would 
 2. Withdraw the items you need and put any crates of those items in a chest.
 3. Open the trade window again, select the offer and check the result before taking it.
 
-**Furnaces:** If the fuel slot holds a crate of empty buckets, the furnace won’t finish drying a wet sponge. Remove the crate and use a regular empty bucket to collect the water.
+**Furnaces:** StackCrate blocks normal attempts to put a crate in the fuel slot. If one is already there, **left-click the crate with an empty cursor** and put it back in your inventory. A crate of empty buckets in that slot stops a wet sponge from drying. Use a regular empty bucket to collect the water.
 
 ### Discard the contents and reset the crate
 

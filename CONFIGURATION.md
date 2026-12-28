@@ -60,6 +60,8 @@ reset:
 
 レシピは縦横それぞれ1～3マスで、各行の長さをそろえます。材料には英大文字を1文字ずつ割り当て、空きマスは半角スペースで表します。各行は引用符で囲みます。
 
+**rc.9での設定チェック：** 項目を省略すると初期値が使われます。キーの誤記・重複や、値を空欄にしたままの設定はセーフモードの原因になります。たとえば、破棄を止めるには `reset:` の下を `enabled: false` にします。`enable: false` や値のない `enabled:` は無効です。収納上限には `storage:` の下で `max-items-per-box: 4096` のように指定してください。
+
 **設定エラーでセーフモードになったら：** 表示は日本語になり、新しい箱のクラフト、収納、自動回収、リセットは停止します。既存の箱からは取り出せます。サーバーログを確認し、設定を修正してから再起動してください。
 
 ### 管理コマンド
@@ -133,6 +135,8 @@ reset:
 ```
 
 Use one to three rows of equal width, with one to three slots per row. Assign a single uppercase letter to each ingredient, use spaces for empty slots and put quotes around each row.
+
+**Settings checks in rc.9:** Omit a setting to use its default. Unknown keys, duplicate keys and blank values can trigger safe mode. To disable resets, use `enabled: false` under `reset:`, not `enable: false` or a blank `enabled:`. To limit capacity, set `max-items-per-box: 4096` under `storage:`, replacing 4096 with your limit.
 
 **If a configuration error triggers safe mode:** StackCrate uses Japanese and disables crafting, deposits, automatic pickup and resets. Players can still withdraw items. Check the server log, fix the configuration and restart the server.
 
